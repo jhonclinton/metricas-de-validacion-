@@ -4,13 +4,13 @@ Este repositorio contiene el desarrollo del Laboratorio de Aprendizaje No Superv
 
 ---
 
-## 📌 Estructura del Repositorio
+## Estructura del Repositorio
 * `actividad_4 (1).ipynb`: Cuaderno de Jupyter (`Google Colab`) con el código fuente en Python, preprocesamiento, análisis de sensibilidad de hiperparámetros y visualización de fronteras de decisión.
 * `README.md`: Documentación técnica del proyecto, análisis metodológico e interpretación de métricas de validación.
 
 ---
 
-## 📊 1. Fundamento Matemático de las Métricas de Validación
+## 1. Fundamento Matemático de las Métricas de Validación
 
 El rendimiento de los algoritmos de clustering se evalúa mediante dos enfoques complementarios basados en la presencia o ausencia de etiquetas de referencia (*ground truth*):
 
@@ -38,7 +38,7 @@ Se aplican de forma "ciega" frente a las etiquetas. Analizan únicamente las car
 
 ---
 
-## 🧬 2. Clasificación y Naturaleza Geométrica de los Modelos
+## 2. Clasificación y Naturaleza Geométrica de los Modelos
 
 En este laboratorio se analizan y contrastan tres arquitecturas fundamentales:
 
@@ -50,7 +50,7 @@ En este laboratorio se analizan y contrastan tres arquitecturas fundamentales:
 
 ---
 
-## 📈 3. Análisis de Comportamiento por Conjunto de Datos
+## 3. Análisis de Comportamiento por Conjunto de Datos
 
 ### A. Dataset IRIS (Estructura Lineal / Mixta)
 * **Comportamiento**: Presenta tres clases de flores, donde una de ellas es perfectamente separable de manera lineal, mientras que las otras dos muestran un ligero solapamiento en el espacio multidimensional.
@@ -67,7 +67,7 @@ En este laboratorio se analizan y contrastan tres arquitecturas fundamentales:
 
 ---
 
-## 🛠️ Requisitos de Ejecución
+## Requisitos de Ejecución
 
 Para clonar este repositorio y reproducir los experimentos, instale las siguientes dependencias esenciales en su entorno de Python:
 
